@@ -1,5 +1,13 @@
 # Development Progress
 
+2019-07-31
+
+![](https://i.imgur.com/842wRNF.png)
+
+2019-07-39
+
+![](https://i.imgur.com/dsLydcL.png)
+
 2019-07-27
 
 ![](https://i.imgur.com/rfNev4u.png)
